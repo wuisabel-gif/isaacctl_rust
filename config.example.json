@@ -1,0 +1,29 @@
+{
+  "local": {
+    "name": "local-workstation",
+    "ros_domain_id": "42"
+  },
+  "machines": {
+    "machine-a": {
+      "name": "machine-a",
+      "host": "<remote-host>",
+      "user": "<remote-user>",
+      "ros_domain_id": "42",
+      "setup_cmd": "<source-ros-setup>",
+      "isaac_process_keywords": ["isaac-sim", "kit"],
+      "ports": []
+    },
+    "machine-b": {
+      "name": "machine-b",
+      "host": "<remote-host>",
+      "user": "<remote-user>",
+      "ros_domain_id": "42",
+      "setup_cmd": "<source-ros-setup>",
+      "ports": []
+    }
+  },
+  "ros": {
+    "expected_topics": ["/clock", "/tf", "/tf_static"],
+    "timeout_seconds": 4
+  }
+}
